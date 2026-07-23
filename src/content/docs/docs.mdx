@@ -1,0 +1,50 @@
+---
+title: Giới thiệu UTH Sync
+description: Ứng dụng quản lý lịch học và deadline cho sinh viên UTH.
+template: doc
+---
+
+import { Card, CardGrid, LinkButton } from '@astrojs/starlight/components';
+
+Chào mừng bạn đến với tài liệu hướng dẫn sử dụng **UTH Sync**.
+
+## UTH Sync là gì?
+
+UTH Sync là một dự án phần mềm mã nguồn mở, hỗ trợ sinh viên Trường Đại học Giao thông Vận tải TP.HCM (UTH) đồng bộ và tự động hóa quản lý học tập:
+- 📅 **Lịch học:** Kéo lịch học trực tiếp từ hệ thống Portal.
+- 📝 **Bài tập & Deadline:** Cập nhật liên tục bài tập từ hệ thống E-Learning (Moodle).
+- 🔔 **Thông báo:** Gửi tin nhắn cập nhật về Telegram cá nhân.
+
+Với thiết kế tập trung vào sự tối giản và tối ưu hiệu suất, UTH Sync tiêu tốn cực ít tài nguyên máy tính, mang lại trải nghiệm mượt mà nhất.
+
+## Bắt đầu nhanh
+
+<CardGrid stagger>
+  <Card title="Cài đặt trên Windows" icon="laptop">
+    Hướng dẫn tải xuống, cài đặt file `.exe` và cách xử lý cảnh báo Windows SmartScreen.
+    
+    [Xem hướng dẫn chi tiết](/install/windows)
+  </Card>
+  <Card title="Cài đặt trên macOS" icon="apple">
+    Cách mở file `.dmg` và thao tác cấp quyền trên macOS (vượt Gatekeeper).
+    
+    [Xem hướng dẫn chi tiết](/install/macos)
+  </Card>
+  <Card title="Cẩm nang Tính năng" icon="star">
+    Khám phá các tính năng mạnh mẽ: Đồng bộ Moodle, Quản lý đa tài khoản, và Telegram Bot.
+    
+    [Khám phá tính năng](/features/moodle-sync)
+  </Card>
+  <Card title="Xử lý Sự cố & FAQ" icon="warning">
+    Các cách khắc phục khi bị kẹt ở màn hình Captcha, lỗi mật khẩu, hoặc lỗi mạng.
+    
+    [Đi đến trang FAQ](/faq/login-issues)
+  </Card>
+</CardGrid>
+
+## Cam kết Bảo mật
+
+UTH Sync xử lý mọi dữ liệu nhạy cảm (như Mã số sinh viên, Mật khẩu Portal) **hoàn toàn ở máy tính của bạn**. Mật khẩu được mã hóa an toàn bằng công nghệ System Keychain của hệ điều hành thông qua Tauri. Chúng tôi không thu thập và không có bất kỳ máy chủ (server) trung gian nào lưu trữ thông tin đăng nhập của bạn.
+
+---
+*Lưu ý: UTH Sync là sản phẩm phi lợi nhuận do sinh viên phát triển, không phải là ứng dụng chính thức do Trường ĐH Giao thông Vận tải TP.HCM phát hành.*

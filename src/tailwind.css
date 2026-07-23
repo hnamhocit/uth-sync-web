@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-brand: #0284c7;
+}
+
+body {
+  @apply bg-slate-950 text-slate-50;
+}
